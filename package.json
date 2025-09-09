@@ -1,0 +1,19 @@
+{
+  "name": "notificacion-service",
+  "version": "1.0.0",
+  "description": "Microservicio para enviar notificaciones vía AWS SES, SQS y S3",
+  "main": "src/handlers/sendNotifications.js",
+  "scripts": {
+    "start": "node src/handlers/sendNotifications.js",
+    "test": "echo \"No test specified\" && exit 0"
+  },
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "@aws-sdk/client-s3": "^3.884.0",
+    "@aws-sdk/client-ses": "^3.883.0",
+    "@aws-sdk/client-sqs": "^3.883.0",
+    "@aws-sdk/lib-dynamodb": "^3.883.0",
+    "mustache": "^4.2.0"
+  }
+}
