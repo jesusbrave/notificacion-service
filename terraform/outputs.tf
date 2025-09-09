@@ -13,3 +13,8 @@ output "sqs_dlq_url" {
 output "dynamodb_table_name" {
   value = aws_dynamodb_table.notifications_logs.name
 }
+
+
+output "lambda_role_arn" {
+  value = aws_iam_role.lambda_role.arn
+}

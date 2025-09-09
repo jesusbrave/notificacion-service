@@ -49,23 +49,6 @@ resource "aws_dynamodb_table" "notifications_logs" {
 # 🔹 IAM Role y Policy para las Lambdas
 # =====================================================
 
-# Role para las Lambdas
-resource "aws_iam_role" "lambda_role" {
-  name = "${var.project_name}-lambda-role"
-
-  assume_role_policy = jsonencode({
-    Version = "2012-10-17",
-    Statement = [
-      {
-        Action = "sts:AssumeRole",
-        Effect = "Allow",
-        Principal = {
-          Service = "lambda.amazonaws.com"
-        }
-      }
-    ]
-  })
-}
 
 # Policy con permisos necesarios
 resource "aws_iam_policy" "lambda_policy" {
